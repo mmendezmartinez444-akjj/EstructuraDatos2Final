@@ -1,0 +1,1 @@
+Como parte del proyecto integradorde la asignatura Estructura de Datos II, desarrollé una aplicación denominada CiudadNav, cuyo propósito es representar una ciudad mediante estructuras de datos no lineales y demostrar cómo estas pueden trabajar de forma conjunta para resolver un problema práctico.
